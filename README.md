@@ -1,4 +1,4 @@
-Hi, I'm Osman Cerrah, a third-year Software Engineering student at Halic University. I have a strong passion for cybersecurity. I actively engage in personal projects and hackathons to enhance my expertise in ethical hacking and network security. 
+Hi, I'm Osman Cerrah, Software Engineering student at Halic University. I have a strong passion for cybersecurity. I actively engage in personal projects and hackathons to enhance my expertise in ethical hacking and network security. 
 
 # Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/osmancerrah) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/osmancerrah) 
